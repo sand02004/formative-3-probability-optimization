@@ -13,6 +13,8 @@ Data (from Part 3):
     initial b = [1, 1]
 """
 
+import utils.transport
+import utils.session
 import numpy as np
 from scipy.optimize import approx_fprime
 import matplotlib.pyplot as plt
